@@ -39,6 +39,8 @@ jobs:
             artifacts/international-report.json
             artifacts/christmas-standard-*.png
           if-no-files-found: ignore
+      - name: Apply verified address compatibility
+        run: python3 migration/apply_legacy_overlay.py --site artifacts/international-site --repository Torremolinos --verify-targets
       - uses: actions/upload-pages-artifact@v3
         with:
           path: artifacts/international-site
