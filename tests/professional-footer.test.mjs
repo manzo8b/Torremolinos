@@ -27,7 +27,7 @@ test('Every footer destination uses a real published route or a documented sourc
   'legal/copyright-credits.html','legal/ai-transparency.html','legal/privacy-policy.html',
   'legal/cookie-policy.html','legal/accessibility.html','legal/contact.html',
   'https://turismotorremolinos.es/es/','https://www.renfe.com/es/es/cercanias/cercanias-malaga',
-  'https://github.com/manzo8b/Torremolinos/issues/new'
+  'https://github.com/marcelojfc/Torremolinos/issues/new'
  ])assert.ok(markup.includes('href="'+url+'"'),url);
  assert.doesNotMatch(markup,/(?:mailto:|tel:|VAT|P\.IVA|partita IVA)/i);
  assert.match(markup,/target="_blank" rel="noopener noreferrer"/);

@@ -1,6 +1,6 @@
 // Route policy: Agenda data still includes untranslated editorial notes.
 export const LANGS=['es','en','it','de','fr','ru'];
-export const BASE='https://manzo8b.github.io/Torremolinos/';
+export const BASE='https://marcelojfc.github.io/Torremolinos/';
 export const ROUTES=[
  {path:'',index:true,probe:'.hero-sub',lists:['#cards']},
  {path:'comer/',index:true,probe:'.hero-copy p',lists:['#featuredCards','#moreCards']},

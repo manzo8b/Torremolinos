@@ -7,7 +7,7 @@
    It unregisters only TORREMOLINOS and deletes only TORREMOLINOS caches.
 */
 'use strict';
-const LEGACY_ORIGIN='https://manzo8b.github.io';
+const LEGACY_ORIGIN='https://marcelojfc.github.io';
 const LEGACY_SCOPE='/Torremolinos/';
 const CACHE_PREFIX='torremolinos-';
 self.addEventListener('install',event=>{

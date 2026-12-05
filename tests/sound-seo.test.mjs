@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const langs=['es','en','it','de','fr','ru'],base='https://manzo8b.github.io/Torremolinos/listen/';
+const langs=['es','en','it','de','fr','ru'],base='https://marcelojfc.github.io/Torremolinos/listen/';
 const url=l=>base+(l==='es'?'':l+'.html');
 test('Sound has six crawlable translated pages with reciprocal SEO links',()=>{
  const ctx={window:{}};vm.runInNewContext(read('listen/content.js'),ctx);

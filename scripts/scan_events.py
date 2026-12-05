@@ -50,7 +50,7 @@ def parsed(html):
     r=Reader();r.feed(html);txt=unescape(" ".join(" ".join(r.parts).split()))
     return txt,r.h3
 def fetch(url,timeout=25):
-    req=urllib.request.Request(url,headers={"User-Agent":"TORREMOLINOS-Events-Monitor/0.5 (+https://github.com/manzo8b/Torremolinos; public-source-monitor)","Accept":"text/html,application/xhtml+xml"})
+    req=urllib.request.Request(url,headers={"User-Agent":"TORREMOLINOS-Events-Monitor/0.5 (+https://github.com/marcelojfc/Torremolinos; public-source-monitor)","Accept":"text/html,application/xhtml+xml"})
     with urllib.request.urlopen(req,timeout=timeout) as resp:
         if resp.status!=200:raise ValueError(f"HTTP {resp.status}")
         ctype=resp.headers.get("Content-Type","")

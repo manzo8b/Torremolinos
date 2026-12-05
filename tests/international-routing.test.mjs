@@ -4,7 +4,7 @@ import {createRequire} from 'node:module';
 import {LANGS,ROUTES,META} from '../scripts/international-config.mjs';
 const require=createRequire(import.meta.url);
 const {file,edition,localize}=require('../locale-routing.js');
-const root=new URL('https://manzo8b.github.io/Torremolinos/');
+const root=new URL('https://marcelojfc.github.io/Torremolinos/');
 test('All 42 application editions share a deterministic URL policy',()=>{
   for(const r of ROUTES)for(const l of LANGS){
     assert.deepEqual(edition(file(r.path,l)),{route:r.path,lang:l});

@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import vm from 'node:vm';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const langs=['es','en','it','de','fr','ru'],base='https://manzo8b.github.io/Torremolinos/stories/';
+const langs=['es','en','it','de','fr','ru'],base='https://marcelojfc.github.io/Torremolinos/stories/';
 const url=l=>base+(l==='es'?'':l+'.html');
 test('Stories indices have real translated content and reciprocal hreflang; dossiers retain Spanish language',()=>{
 const original=read('stories/index.html');

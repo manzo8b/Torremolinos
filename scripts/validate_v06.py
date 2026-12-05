@@ -7,7 +7,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://manzo8b.github.io/Torremolinos/"
+BASE="https://marcelojfc.github.io/Torremolinos/"
 DRAFTS=[
   "anteprima/index.html",
   "legal/privacy-policy.html",

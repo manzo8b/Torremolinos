@@ -23,8 +23,8 @@ function makeEvents(){
      match:async()=>null,
    },
    self:{
-     registration:{scope:'https://manzo8b.github.io/Torremolinos/'},
-     location:{origin:'https://manzo8b.github.io'},
+     registration:{scope:'https://marcelojfc.github.io/Torremolinos/'},
+     location:{origin:'https://marcelojfc.github.io'},
      clients:{claim:async()=>{claimed.push(true)}},
      skipWaiting:()=>{},
      addEventListener:(name,fn)=>{events[name]=fn},
@@ -48,10 +48,10 @@ test('Only TORREMOLINOS caches are ever evicted, never other projects',async()=>
 test('Fetch interception is strictly limited to this application scope',async()=>{
  const {events}=makeEvents();
  for(const url of [
-   'https://manzo8b.github.io/Lune_X/assets/audio/music.mp3',
-   'https://manzo8b.github.io/manzo-ai/',
+   'https://marcelojfc.github.io/Lune_X/assets/audio/music.mp3',
+   'https://marcelojfc.github.io/manzo-ai/',
    'https://example.com/Torremolinos/',
-   'https://manzo8b.github.io/Torremolinos-other/',
+   'https://marcelojfc.github.io/Torremolinos-other/',
  ]){
    let called=0;
    events.fetch({request:{method:'GET',url},respondWith:()=>{called++}});
@@ -59,14 +59,14 @@ test('Fetch interception is strictly limited to this application scope',async()=
  }
  let handled=0;let completed;
  events.fetch({
-  request:{method:'GET',url:'https://manzo8b.github.io/Torremolinos/comer/'},
+  request:{method:'GET',url:'https://marcelojfc.github.io/Torremolinos/comer/'},
   respondWith:p=>{handled++;completed=p}
  });
  assert.equal(handled,1);
  await completed;
  let posted=0;
  events.fetch({
-  request:{method:'POST',url:'https://manzo8b.github.io/Torremolinos/api'},
+  request:{method:'POST',url:'https://marcelojfc.github.io/Torremolinos/api'},
   respondWith:()=>{posted++}
  });
  assert.equal(posted,0);
